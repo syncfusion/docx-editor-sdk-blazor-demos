@@ -22,6 +22,10 @@ namespace BlazorDemos.Components
         };
 #endif
 
+        private string AccessibilityScriptPath => isNET8_0
+            ? BlazorDemos.Shared.SampleService.AssetsPath + "scripts/accessibility/accessibility.js"
+            : Assets[BlazorDemos.Shared.SampleService.AssetsPath + "scripts/accessibility/accessibility.js"];
+
         protected override void OnInitialized()
         {
 #if NET11_0
